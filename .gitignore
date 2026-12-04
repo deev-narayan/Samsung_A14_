@@ -1,0 +1,22 @@
+# Binaries and platform tools
+tools/
+*.zip
+*.7z
+*.rar
+
+# Samsung Firmware & Partition Archives
+*.tar
+*.tar.md5
+*.lz4
+*.bin
+*.img
+phone_backup/*.tar
+phone_backup/*.tar.md5
+phone_backup/*.img
+!phone_backup/.gitkeep
+!phone_backup/README.md
+
+# Logs and runtime caches
+*.log
+__pycache__/
+.venv/
